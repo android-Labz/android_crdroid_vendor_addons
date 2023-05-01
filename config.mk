@@ -237,3 +237,16 @@ PRODUCT_PACKAGES += \
     MicroWaveWiFiOverlay \
     SharpWiFiOverlay \
     NothingDotWiFiOverlay
+
+# Navbar styles
+PRODUCT_PACKAGES += \
+    NavbarAndroidOverlay \
+    NavbarAsusOverlay \
+    NavbarMotoOverlay \
+    NavbarNexusOverlay \
+    NavbarOldOverlay \
+    NavbarOnePlusOverlay \
+    NavbarOneUiOverlay \
+    NavbarSammyOverlay \
+    NavbarTecnoCamonOverlay \
+    NavbarDoraOverlay
