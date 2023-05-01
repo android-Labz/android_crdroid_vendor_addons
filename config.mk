@@ -118,6 +118,23 @@ PRODUCT_PACKAGES += \
     FontVladivostokOverlay \
     FontDotComOverlay
 
+# Data icons
+PRODUCT_PACKAGES += \
+    AuroraDataOverlay \
+    FaintUIDataOverlay \
+    GradiconDataOverlay \
+    LornDataOverlay \
+    PlumpyDataOverlay
+
+# Icon Data
+PRODUCT_PACKAGES += \
+    IconDataDefault \
+    IconDataFive \
+    IconDataFour \
+    IconDataOne \
+    IconDataThree \
+    IconDataTwo
+
 # Statusbar Icons
 PRODUCT_PACKAGES += \
         AquariumSignalOverlay \
